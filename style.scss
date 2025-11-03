@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+header{
+   display: flex;//é uma forma de deixar as caixas flexíveis, com ele, organizamos sem mexer nos item da caixa pai. para mexer nos filhos, nós falamos com o pai.
+   //Por padrão os itens do container ficam um ao lado do outro.
+   border: solid green 5px;
+   height: 10vh;
+
+   //justify-content: space-between;//ele dá um expaçamento no eixo horizontal. Alinha o primeiro item no começo, o último no final e os outros separados igualmente.
+
+   justify-content: space-around;//ele traz um espaçamento nas extremidades(espaço no inicio e no fim).
+
+    //justify-content: space-evenly;// ele dá um espaçamento igual em cada intem na mesma linha.
+
+    //justify-content: flex-start;//
+   // justify-content: flex-end;//
+
+   align-items: center;// ele da um espaçamento ou alinhamento na vertical.
+   //align-items:start;// alinha na vertical para ficar no início da caixa
+
+//align-items:end;// alinha na vertical para ficar no final da caixa
+
+   h1{
+
+    background-color: #FF0000;
+   }
+
+
+
+}
