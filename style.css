@@ -11,14 +11,44 @@ header {
   justify-content: space-around;
   align-items: center;
 }
-header h1 {
-  background-color: #FF0000;
+header .caixaLogo {
+  display: flex;
+  justify-content: space-around;
+  width: 15%;
 }
 header nav {
-  background-color: aqua;
   height: 10vh;
-  width: 40%;
+  width: 35%;
   display: flex;
   align-items: center;
   justify-content: space-around;
+}
+
+.produtosdisponives {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: white;
+  height: 80vh;
+}
+.produtosdisponives article {
+  border: solid #16a34a;
+  width: 18%;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.produtosdisponives article img {
+  width: 100%;
+  height: auto;
+}
+.produtosdisponives article button {
+  margin-bottom: 2rem;
+  padding: 1rem;
+}
+.produtosdisponives article p {
+  text-align: center;
+  width: 90%;
 }/*# sourceMappingURL=style.css.map */
